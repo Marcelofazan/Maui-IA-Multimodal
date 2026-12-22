@@ -1,5 +1,5 @@
 
-## 🤖 Maui-IA-Assistente-Multimodal
+## 🤖 Maui-IA-Multimodal
 Assistente inteligente multimodal (texto, visão computacional e voz) para motoristas de aplicativo e caminhoneiros, desenvolvido em **.NET MAUI 10** com API em **C# ASP.NET Core** integrada ao **Google Gemini** via SDK OpenAI.
 
 #### 🎨 Aqui está uma demonstração do projeto
